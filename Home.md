@@ -1,1 +1,2 @@
-Welcome to the minivote-api wiki!
+# Welcome to the minivote-api wiki!
+
