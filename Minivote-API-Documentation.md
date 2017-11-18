@@ -61,3 +61,54 @@ Request 의 body 는 밑의 형식대로, JSON 으로 말아서 넣어 주세요
     ]
 }
 ```
+
+## Viewing Result
+### GET - 127.0.0.1:8000/poll/result/
+결과 조회 api 는 GET 요청과 POST 요청 둘 다 지원합니다.  
+GET 요청을 보낼 시, 전체 투표에 대한 결과를, POST 요청을 투표 제목과 같이 보낼 시 해당 투표에 대한 결과만을 반환합니다.
+
+GET 요청에 대한 결과 응답은 이렇습니다.
+```json
+[
+    {
+        "title": "가장 좋아하는 운동은?",
+        "selections": [
+            {
+                "body": "축구",
+                "num_people": 0
+            },
+            {
+                "body": "농구",
+                "num_people": 0
+            },
+            {
+                "body": "야구",
+                "num_people": 1
+            }
+        ]
+    },
+    {
+        "title": "오늘 뭐 먹지?",
+        "selections": [
+            {
+                "body": "치킨",
+                "num_people": 0
+            },
+            {
+                "body": "피자",
+                "num_people": 1
+            },
+            {
+                "body": "족발",
+                "num_people": 0
+            },
+            {
+                "body": "보쌈",
+                "num_people": 0
+            }
+        ]
+    }
+]
+```
+
+### POST - 127.0.0.1:8000/poll/result/
