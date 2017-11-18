@@ -41,3 +41,23 @@ Request 의 body 는 반드시 해당 형식을 따라서, JSON 으로 말아서
     ]
 }
 ```
+
+## Updating a poll
+### POST - 127.0.0.1:8000/poll/update/
+투표 현황의 반영 요청을 해당 URL 로 보내시면 됩니다. 반드시 POST 로 보내주세요!  
+Request 의 body 는 밑의 형식대로, JSON 으로 말아서 넣어 주세요.
+```json
+{
+    "poll": "가장 좋아하는 운동은?",
+    "choices": [
+      {
+        "name": "축구",
+        "selected": false
+      },
+      {
+        "name": "야구",
+        "selected": true
+      }
+    ]
+}
+```
