@@ -144,11 +144,11 @@ GET 요청에 대한 결과 응답은 이렇습니다.
 ## Command Line 에서 보내기
 cURL 을 사용하여, 다음 형식으로 http 요청을 보내시면 결과를 받으실 수 있습니다!
 ```
-curl -X POST \
+$ curl -X POST \
   http://127.0.0.1:8000/poll/URL/ \
   --user USER:PASSWD \
   -H 'content-type: application/json' \
   -d '{
 	"key": value
-}'
+  }'
 ```
